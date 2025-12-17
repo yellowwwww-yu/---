@@ -11,6 +11,7 @@ public class Idle : State
     public override void OnEnter()
     {
         Debug.Log("进入idle");
+        // cxt.RB.velocity = Vector2.zero;
         cxt.moveController.ChangeMoveModule("normal");
     }
     public override void OnUpdate()
