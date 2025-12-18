@@ -4,7 +4,6 @@ using UnityEngine;
 
 public abstract class EnemyState
 {
-    public EnemyStateMachine stateMachine;
     
     public virtual void OnEnter()
     {

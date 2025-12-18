@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class EnemyStateMachine : MonoBehaviour
+public abstract class EnemyStateMachine : MonoBehaviour
 {
     public EnemyState curState;
     public Dictionary<string,EnemyState> states = new Dictionary<string, EnemyState>();
