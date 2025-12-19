@@ -29,7 +29,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2308061436482003486}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.80848503, y: 0.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -77,7 +77,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
-  m_Sprite: {fileID: 21300000, guid: 2cba4f5498e0a734a99424f29010b359, type: 3}
+  m_Sprite: {fileID: 1196499452, guid: 28bad1c7daf8658419fa76b055a0728c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -123,8 +123,8 @@ PolygonCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3, y: 1}
+    pivot: {x: 0.38, y: 0.28}
+    oldSize: {x: 7, y: 7}
     newSize: {x: 3, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -132,14 +132,14 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.16243076, y: 0.5}
-      - {x: -0.5330272, y: 0.5049832}
-      - {x: -1.2030287, y: -0.3352902}
-      - {x: -0.5532298, y: -0.50455785}
-      - {x: 0.35224724, y: -0.48505068}
-      - {x: 1.2356029, y: -0.32143784}
-      - {x: 1.5199318, y: -0.07316923}
-      - {x: 1.2520895, y: 0.20736504}
+    - - {x: 3.436888, y: 0.7166541}
+      - {x: 1.3858287, y: 1.098217}
+      - {x: -1.2789087, y: -0.5527547}
+      - {x: -0.5152461, y: -0.8538561}
+      - {x: 0.35224724, y: -1.136876}
+      - {x: 2.4293942, y: -1.2149509}
+      - {x: 4.089765, y: -0.72004974}
+      - {x: 4.3119392, y: -0.00945437}
   m_UseDelaunayMesh: 0
 --- !u!114 &312308871430710653
 MonoBehaviour:

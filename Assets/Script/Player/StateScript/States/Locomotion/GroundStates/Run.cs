@@ -14,6 +14,7 @@ public class Run : State
     {
         Debug.Log("½øÈërun");
         cxt.moveController.ChangeMoveModule("run");
+        cxt.animator.Play("run");
     }
     public override void OnUpdate()
     {

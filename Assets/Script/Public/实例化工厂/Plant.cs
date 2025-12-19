@@ -45,7 +45,7 @@ public class Plant : MonoBehaviour
     public void CreatJumpSmoke(Transform parent)
     {
         GameObject jumpSmoke = PoolManager.instance.Get(JumpSmoke);
-        Vector3 offset = new Vector3(0,-0.2f,0);
+        Vector3 offset = new Vector3(0,-1.5f,0);
         jumpSmoke.transform.position = parent.transform.position+offset;
     }
 
@@ -60,7 +60,7 @@ public class Plant : MonoBehaviour
     {
         GameObject rushSmoke = PoolManager.instance.Get(RushSmoke);
         float direction = parent.localScale.x;
-        Vector3 offset = new Vector3(-0.5f*direction,0,0);
+        Vector3 offset = new Vector3(-0.5f*direction,-1.26f,0);
         rushSmoke.transform.position = parent.transform.position+offset;
         rushSmoke.transform.localScale = parent.transform.localScale;
     }
@@ -77,7 +77,7 @@ public class Plant : MonoBehaviour
     public void CreatLandSmoke(Transform parent)
     {
         GameObject landSmoke = PoolManager.instance.Get(LandSmoke);
-        Vector3 offset = new Vector3(0,-0.6f,0);
+        Vector3 offset = new Vector3(0,-2f,0);
         landSmoke.transform.position = parent.transform.position+offset;
     }
 
@@ -87,7 +87,7 @@ public class Plant : MonoBehaviour
         {
             GameObject normalAttack = PoolManager.instance.Get(NormalAttack);
             normalAttack.transform.SetParent(parent);
-            normalAttack.transform.localPosition = new Vector3(0.8f,0.07f,0);
+            normalAttack.transform.localPosition = new Vector3(0.5f,0,0);
             Collider2D collider = normalAttack.GetComponent<Collider2D>();
             collider.enabled = true;
         }
@@ -95,7 +95,7 @@ public class Plant : MonoBehaviour
         {
             GameObject comboAttack = PoolManager.instance.Get(ComboAttack);
             comboAttack.transform.SetParent(parent);
-            comboAttack.transform.localPosition = new Vector3(0.8f,0.07f,0);
+            comboAttack.transform.localPosition = new Vector3(0.5f,0,0);
             Collider2D collider = comboAttack.GetComponent<Collider2D>();
             collider.enabled = true;
         }
@@ -103,7 +103,7 @@ public class Plant : MonoBehaviour
         {
             GameObject upAttack = PoolManager.instance.Get(UpAttack);
             upAttack.transform.SetParent(parent);
-            upAttack.transform.localPosition = new Vector3(0,1.2f,0);
+            upAttack.transform.localPosition = new Vector3(0,0,0);
             Collider2D collider = upAttack.GetComponent<Collider2D>();
             collider.enabled = true;
         }
@@ -111,7 +111,7 @@ public class Plant : MonoBehaviour
         {
             GameObject downAttack = PoolManager.instance.Get(DownAttack);
             downAttack.transform.SetParent(parent);
-            downAttack.transform.localPosition = new Vector3(0,-1.2f,0);
+            downAttack.transform.localPosition = new Vector3(0,0,0);
             Collider2D collider = downAttack.GetComponent<Collider2D>();
             collider.enabled = true;
         }

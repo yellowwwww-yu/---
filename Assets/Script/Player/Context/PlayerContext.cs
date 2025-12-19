@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using JetBrains.Rider.Unity.Editor;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PlayerContext : MonoBehaviour
@@ -9,6 +10,7 @@ public class PlayerContext : MonoBehaviour
     public Rigidbody2D RB;
     public Curve curve;
     public MoveController moveController;
+    public Animator animator;
     [Header(" Ù–‘÷µ")]
     public float WalkSpeed;
     public float RunSpeed;
@@ -40,10 +42,12 @@ public class PlayerContext : MonoBehaviour
         RB = gameObject.GetComponent<Rigidbody2D>();
         curve = gameObject.GetComponent<Curve>();
         moveController = gameObject.GetComponent<MoveController>();
+        animator = gameObject.GetComponent<Animator>();
     }
 
     private void Update()
     {
+        SetAnimation();
         FaceDirection = (Vector2)transform.localScale;
 
         if (comboTime > 0)
@@ -68,5 +72,10 @@ public class PlayerContext : MonoBehaviour
     public void StartAttackCooling()
     {
         coolingTime = maxCoolingTime;
+    }
+
+    private void SetAnimation()
+    {
+        animator.SetFloat("velocityY",RB.velocity.y);
     }
 }

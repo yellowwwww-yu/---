@@ -65,49 +65,77 @@ PrefabInstance:
       value: 5111
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[0].x
+      value: 3.926787
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[0].y
+      value: 0.6714325
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[1].x
+      value: 1.6646941
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[1].y
+      value: 1.4901357
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[2].x
-      value: -1.028624
+      value: -1.3150263
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[2].y
-      value: 0.36731267
+      value: 1.9802094
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[3].x
+      value: -1.4347475
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[3].y
+      value: -0.5674542
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[4].x
-      value: 0.50672054
+      value: 0.4464252
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[4].y
-      value: -0.45016956
+      value: -0.70642394
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[5].x
-      value: 1.2256365
+      value: 1.8512001
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[5].y
-      value: -0.19187975
+      value: -0.6290193
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[6].x
-      value: 1.5199318
+      value: 4.090015
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[6].y
-      value: 0.06635499
+      value: -0.18236266
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[7].x
-      value: 1.2570724
+      value: 4.3622746
       objectReference: {fileID: 0}
     - target: {fileID: 3831860769887577241, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[7].y
-      value: 0.3120079
+      value: 0.16880661
       objectReference: {fileID: 0}
     - target: {fileID: 6374183644855576066, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_FlipY
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6374183644855576066, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2002883713, guid: 28bad1c7daf8658419fa76b055a0728c, type: 3}
     - target: {fileID: 6374183644855576066, guid: fd89d5137d151a04da84eb80c3cb0b50, type: 3}
       propertyPath: m_SortingOrder
       value: 2

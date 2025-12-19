@@ -149,7 +149,7 @@ Transform:
   m_GameObject: {fileID: 1665993}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.003, y: -0.234, z: 0}
+  m_LocalPosition: {x: -0.003, y: -1.69, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -199,8 +199,8 @@ CapsuleCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0.004579124, y: -0.2797751}
-  m_Size: {x: 0.99084276, y: 0.20315781}
+  m_Offset: {x: 0.122194834, y: -0.27977514}
+  m_Size: {x: 0.7501971, y: 0.20315781}
   m_Direction: 1
 --- !u!1 &90162201
 GameObject:
@@ -1637,8 +1637,8 @@ CapsuleCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0.027409598, y: 0.00060892105}
-  m_Size: {x: 0.18902388, y: 0.9908948}
+  m_Offset: {x: 0.027409598, y: -0.015116692}
+  m_Size: {x: 0.18902388, y: 3.8690124}
   m_Direction: 0
 --- !u!1 &1366249047
 GameObject:
@@ -1906,6 +1906,7 @@ GameObject:
   - component: {fileID: 1974892563}
   - component: {fileID: 1974892564}
   - component: {fileID: 1974892565}
+  - component: {fileID: 1974892566}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -1945,18 +1946,18 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.11736131, y: -0.021847725}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.38, y: 0.28}
+    oldSize: {x: 7, y: 7}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.7652774, y: 3.8910966}
   m_EdgeRadius: 0
 --- !u!50 &1974892559
 Rigidbody2D:
@@ -2026,7 +2027,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: 21300000, guid: 37336e545e1fc29409030af6e6489e81, type: 3}
+  m_Sprite: {fileID: 1376145935, guid: 28bad1c7daf8658419fa76b055a0728c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2046,7 +2047,7 @@ Transform:
   m_GameObject: {fileID: 1974892557}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.57, y: -3.42, z: 0}
+  m_LocalPosition: {x: -7.14, y: -1.16, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2132,6 +2133,27 @@ MonoBehaviour:
   turnAround: 0
   canMove: 1
   runDirection: 1
+--- !u!95 &1974892566
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1974892557}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f44530dfc5a8d3f4ca7232284086ff1b, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2068543449
 GameObject:
   m_ObjectHideFlags: 0

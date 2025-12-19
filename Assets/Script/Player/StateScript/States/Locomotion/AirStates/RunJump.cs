@@ -13,6 +13,7 @@ public class RunJump : State
         Debug.Log("Ω¯»ÎRunJump");
         Plant.instance.CreatJumpSmoke(cxt.transform);
         cxt.RB.velocity = new Vector2(cxt.RB.velocity.x,cxt.JumpForce);
+        cxt.animator.Play("jumpTree");
     }
 
     public override void OnUpdate()

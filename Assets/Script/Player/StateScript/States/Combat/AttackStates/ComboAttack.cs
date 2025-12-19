@@ -16,6 +16,7 @@ public class ComboAttack : State
         cxt.ResetCombo();
         cxt.AttackDirection = new Vector2(cxt.transform.localScale.x,0);
         Plant.instance.CreatAttackEffcet(cxt.transform,"combo");
+        cxt.animator.Play("comboAttack");
     }
 
     public override void OnUpdate()
