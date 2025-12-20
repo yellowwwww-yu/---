@@ -12,7 +12,7 @@ public class Rush : State
     public override void OnEnter()
     {
         Debug.Log("Ω¯»ÎRush");
-        cxt.animator.Play("rush");
+        playerSM.ChangeAnimation("rush");
         if (cxt.OnFloor)
         {
             Plant.instance.CreatRushSmoke(cxt.transform);

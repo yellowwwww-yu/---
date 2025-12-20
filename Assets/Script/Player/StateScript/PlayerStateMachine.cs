@@ -9,6 +9,7 @@ public class PlayerStateMachine : MonoBehaviour
     public PlayerContext cxt;
     public State rootState;
     public State curState;
+    public string curAnimation = "idle";
     
 
     private void Awake()
@@ -25,6 +26,7 @@ public class PlayerStateMachine : MonoBehaviour
 
     private void Update()
     {
+        CheckAnimation();
         curState.OnUpdate();
         cxt.curState = curState;
     }
@@ -69,5 +71,20 @@ public class PlayerStateMachine : MonoBehaviour
             states.Pop().OnEnter();
         }
         curState = to;
+    }
+
+    public void ChangeAnimation(string name)
+    {
+        cxt.animator.Play(name);
+        curAnimation = name;
+    }
+
+    private void CheckAnimation()
+    {
+        var curAnimationData = cxt.animator.GetCurrentAnimatorStateInfo(0);
+        if (!curAnimationData.IsName(curAnimation))
+        {
+            cxt.animator.Play(curAnimation);
+        }
     }
 }

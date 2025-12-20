@@ -13,7 +13,7 @@ public class Fall : State
     {
         Debug.Log("½øÈëfall");
         cxt.moveController.ChangeMoveModule("air");
-        cxt.animator.Play("fall");
+        playerSM.ChangeAnimation("fall");
     }
     public override void OnUpdate()
     {

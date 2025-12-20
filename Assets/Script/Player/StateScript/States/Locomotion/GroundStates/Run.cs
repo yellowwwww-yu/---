@@ -14,7 +14,7 @@ public class Run : State
     {
         Debug.Log("½øÈërun");
         cxt.moveController.ChangeMoveModule("run");
-        cxt.animator.Play("run");
+        playerSM.ChangeAnimation("run");
     }
     public override void OnUpdate()
     {
@@ -31,10 +31,10 @@ public class Run : State
         {
             playerSM.ChangeState(parentState.children["idle"]);
         }
-        // else if (moveDirection!=0&&!InputManager.inistance.run&&!slowDown&&!turnAround)
-        // {
-        //     playerSM.ChangeState(parentState.children["walk"]);
-        // }
+        else if (moveDirection!=0&&!InputManager.inistance.run&&!slowDown&&!turnAround)
+        {
+            playerSM.ChangeState(parentState.children["walk"]);
+        }
     }
     public override void OnExit()
     {

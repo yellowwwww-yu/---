@@ -15,7 +15,7 @@ public class NormalAttack : State
         cxt.StartCombo();
         cxt.AttackDirection = new Vector2(cxt.transform.localScale.x,0);
         Plant.instance.CreatAttackEffcet(cxt.transform,"normal");
-        cxt.animator.Play("normalAttack");
+        playerSM.ChangeAnimation("normalAttack");
     }
 
     public override void OnUpdate()

@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Walk : State
@@ -11,16 +12,11 @@ public class Walk : State
     public override void OnEnter()
     {
         Debug.Log("½øÈëwalk");
-        cxt.animator.Play("walk");
+        playerSM.ChangeAnimation("walk");
     }
     public override void OnUpdate()
     {
         base.OnUpdate();
-        var curAnimation = cxt.animator.GetCurrentAnimatorStateInfo(0);
-        if (!curAnimation.IsName("walk"))
-        {
-            cxt.animator.Play("walk");
-        }
     }
     public override void OnFixedUpdate()
     {

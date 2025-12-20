@@ -14,7 +14,7 @@ public class UpAttack : State
         base.OnEnter();
         cxt.AttackDirection = new Vector2(0,1);
         Plant.instance.CreatAttackEffcet(cxt.transform,"up");
-        cxt.animator.Play("upAttack");
+        playerSM.ChangeAnimation("upAttack");
     }
 
     

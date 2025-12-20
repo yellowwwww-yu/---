@@ -13,7 +13,7 @@ public class Idle : State
         Debug.Log("进入idle");
         // cxt.RB.velocity = Vector2.zero;
         cxt.moveController.ChangeMoveModule("normal");
-        cxt.animator.Play("idle");
+        playerSM.ChangeAnimation("idle");
     }
     public override void OnUpdate()
     {
