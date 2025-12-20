@@ -30,6 +30,7 @@ public class PlayerContext : MonoBehaviour
     public bool OnWall = false;
     public bool hurt = false;
     public bool hit = false;
+    public bool attackEnd = false;
     public bool attackCooling => coolingTime>0;
     private float coolingTime = 0;
     public float maxCoolingTime = 0.45f;
@@ -77,5 +78,30 @@ public class PlayerContext : MonoBehaviour
     private void SetAnimation()
     {
         animator.SetFloat("velocityY",RB.velocity.y);
+    }
+
+    public void CreatNormalDaoguang()
+    {
+        Plant.instance.CreatAttackEffcet(transform,"normal");
+    }
+
+    public void CreatComboDaoguang()
+    {
+        Plant.instance.CreatAttackEffcet(transform,"combo");
+    }
+
+    public void CreatDownDaoguang()
+    {
+        Plant.instance.CreatAttackEffcet(transform,"down");
+    }
+
+    public void CreatUpDaoguang()
+    {
+        Plant.instance.CreatAttackEffcet(transform,"up");
+    }
+
+    public void AttackEnd()
+    {
+        attackEnd = true;
     }
 }

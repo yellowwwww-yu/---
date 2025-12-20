@@ -27,11 +27,11 @@ public class Run : State
         float moveDirection = cxt.moveController.inputDirX;
         slowDown = cxt.moveController.slowDown;
         turnAround = cxt.moveController.turnAround;
-        if (!InputManager.inistance.run&&Mathf.Abs(cxt.RB.velocity.x)<0.1&&!slowDown&&!turnAround)
+        if (!InputManager.inistance.run&&Mathf.Abs(cxt.RB.velocity.x)<0.1)
         {
             playerSM.ChangeState(parentState.children["idle"]);
         }
-        else if (moveDirection!=0&&!InputManager.inistance.run&&!slowDown&&!turnAround)
+        else if (moveDirection!=0&&!InputManager.inistance.run)
         {
             playerSM.ChangeState(parentState.children["walk"]);
         }

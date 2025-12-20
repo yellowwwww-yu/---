@@ -2070,6 +2070,7 @@ MonoBehaviour:
   RB: {fileID: 0}
   curve: {fileID: 0}
   moveController: {fileID: 0}
+  animator: {fileID: 0}
   WalkSpeed: 3
   RunSpeed: 7
   JumpForce: 15
@@ -2086,7 +2087,8 @@ MonoBehaviour:
   OnWall: 0
   hurt: 0
   hit: 0
-  maxCoolingTime: 0.35
+  attackEnd: 0
+  maxCoolingTime: 0.5
   maxComboTime: 1
 --- !u!114 &1974892563
 MonoBehaviour:
@@ -2101,6 +2103,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cxt: {fileID: 0}
+  curAnimation: idle
 --- !u!114 &1974892564
 MonoBehaviour:
   m_ObjectHideFlags: 0
