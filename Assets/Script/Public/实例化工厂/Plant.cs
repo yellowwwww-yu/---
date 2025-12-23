@@ -16,6 +16,7 @@ public class Plant : MonoBehaviour
     public GameObject UpAttack;
     public GameObject DownAttack;
     public GameObject ComboAttack;
+    public GameObject BoolSysetem;
     public static Plant instance;
     private void Awake()
     {
@@ -119,5 +120,23 @@ public class Plant : MonoBehaviour
             Collider2D collider = downAttack.GetComponent<Collider2D>();
             collider.enabled = true;
         }
+    }
+
+    public void CreatBool(Transform parent,Vector2 hitDirection)
+    {
+        GameObject boolSystem = PoolManager.instance.Get(BoolSysetem);
+        boolSystem.transform.position = parent.position;
+        Vector3 newRotation = boolSystem.transform.eulerAngles;
+        if (hitDirection.x > 0)
+        {
+            newRotation.z = -12;
+            boolSystem.transform.eulerAngles = newRotation;
+        }
+        else if (hitDirection.x < 0)
+        {
+            newRotation.z = -12+160;
+            boolSystem.transform.eulerAngles = newRotation;
+        }
+        boolSystem.GetComponent<ParticleSystem>().Play();
     }
 }

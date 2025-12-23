@@ -38,6 +38,10 @@ public class PlungerAttack : PlungerState
 
     public override void OnFixedUpdate()
     {
+        if (cxt.hurt)
+        {
+            return;
+        }
         if (attack)
         {
             float process = time/cxt.AttackSpeedUpDuration;

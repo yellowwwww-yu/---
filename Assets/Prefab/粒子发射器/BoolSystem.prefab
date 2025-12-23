@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 4423401929961365207}
   - component: {fileID: 1447765706927978740}
   - component: {fileID: 4759486096283566227}
+  - component: {fileID: 7416820544284519293}
+  - component: {fileID: 6321989475767238826}
   m_Layer: 12
   m_Name: BoolSystem
   m_TagString: Untagged
@@ -170,8 +172,8 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 11
-      minScalar: 5
+      scalar: 16
+      minScalar: 8
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -4889,6 +4891,33 @@ ParticleSystemRenderer:
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
   m_MaskInteraction: 0
+--- !u!114 &7416820544284519293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4991647437031171589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 762975724e8662f47bea50c58f556e97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  boolSystem: {fileID: 0}
+  contral: {fileID: 0}
+--- !u!114 &6321989475767238826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4991647437031171589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aaeb178306b7e24ebf7ab7a26410a94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  originPrefab: {fileID: 0}
 --- !u!1 &7864957813172460733
 GameObject:
   m_ObjectHideFlags: 0
@@ -4917,7 +4946,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.2, y: 0.2, z: 1}
+  m_LocalScale: {x: 0.7, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4423401929961365207}

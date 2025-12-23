@@ -79,6 +79,8 @@
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\AirStates\Jump.cs" />
     <Compile Include="Assets\Script\Enemy\Public\StateMachine\EnemyState.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Combat\AttackStates\ComboAttack.cs" />
+    <Compile Include="Assets\Script\BoolParticleSystem\BoolSystem.cs" />
+    <Compile Include="Assets\Script\Enemy\下砸小怪\HitBox&amp;HurtBox\PlungerHitBox.cs" />
     <Compile Include="Assets\Settings\InputSet\InputManager.cs" />
     <Compile Include="Assets\Script\Player\Context\PlayerContext.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\PlungerState.cs" />
@@ -105,6 +107,7 @@
     <Compile Include="Assets\Script\Public\HitBox&amp;HurtBox\HitData.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerChase.cs" />
     <Compile Include="Assets\Script\Player\MoveController\MoveController.cs" />
+    <Compile Include="Assets\Script\Enemy\Public\KnockBack\RepulseSystem.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\AirStates\RunJump.cs" />
     <Compile Include="Assets\Settings\InputSet\Input.cs" />
     <Compile Include="Assets\Script\Player\HitBox&amp;HurtBox\PlayerHurtBox.cs" />
@@ -113,7 +116,9 @@
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\AirState.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\PlungerStateMachine.cs" />
     <Compile Include="Assets\Script\Enemy\TestMan\TestManContext.cs" />
+    <Compile Include="Assets\Script\Enemy\Public\HitBox&amp;HurtBox\EnemyHurtBox.cs" />
     <Compile Include="Assets\Script\Enemy\Public\PlayerCheck\AttackRangeCheck.cs" />
+    <Compile Include="Assets\Script\Enemy\下砸小怪\HitBox&amp;HurtBox\PlungerHurtBox.cs" />
     <Compile Include="Assets\Script\Public\对象池\PoolManager.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Combat\AttackStates\DownAttack.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\Locomotion.cs" />

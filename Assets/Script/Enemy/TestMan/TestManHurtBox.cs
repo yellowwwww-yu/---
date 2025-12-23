@@ -3,49 +3,50 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class TestManHurtBox : HurtBox
+public class TestManHurtBox : EnemyHurtBox
 {
     private TestManContext cxt;
     public float knockDuration = 0.2f;
 
-    private void Awake()
+    public override void Awake()
     {
+        base.Awake();
         cxt = gameObject.GetComponentInParent<TestManContext>();
     }
     public override void OnHurt(HitData hitData)
     {
         base.OnHurt(hitData);
-        Plant.instance.CreatHitEffect(transform.parent,new Vector3(1,2,1));
+        // Plant.instance.CreatHitEffect(transform.parent,new Vector3(1,2,1));
         Vector2 forceDirection = hitData.hitDirection;
-        ChangeBoolDirection(forceDirection);
-        SquirtBool();
+        // ChangeBoolDirection(forceDirection);
+        // SquirtBool();
         ApplayKnock(forceDirection,hitData);
-        SetSP();
+        // SetSP();
     }
 
-    private void ChangeBoolDirection(Vector2 hitDirection)
-    {
-        Vector3 newRotation = cxt.boolSystemObj.transform.eulerAngles;
-        if (cxt.boolSystem.IsAlive())
-        {
-            return;
-        }
-        if (hitDirection.x > 0)
-        {
-            newRotation.z = -12;
-            cxt.boolSystemObj.transform.eulerAngles = newRotation;
-        }
-        else if (hitDirection.x < 0)
-        {
-            newRotation.z = -12+160;
-            cxt.boolSystemObj.transform.eulerAngles = newRotation;
-        }
-    }
+    // private void ChangeBoolDirection(Vector2 hitDirection)
+    // {
+    //     Vector3 newRotation = cxt.boolSystemObj.transform.eulerAngles;
+    //     if (cxt.boolSystem.IsAlive())
+    //     {
+    //         return;
+    //     }
+    //     if (hitDirection.x > 0)
+    //     {
+    //         newRotation.z = -12;
+    //         cxt.boolSystemObj.transform.eulerAngles = newRotation;
+    //     }
+    //     else if (hitDirection.x < 0)
+    //     {
+    //         newRotation.z = -12+160;
+    //         cxt.boolSystemObj.transform.eulerAngles = newRotation;
+    //     }
+    // }
 
-    private void SquirtBool()
-    {
-        cxt.boolSystem.Play();
-    }
+    // private void SquirtBool()
+    // {
+    //     cxt.boolSystem.Play();
+    // }
 
     private void ApplayKnock(Vector2 forceDirection,HitData hitData)
     {
@@ -68,15 +69,15 @@ public class TestManHurtBox : HurtBox
         }
     }
 
-    private void SetSP()
-    {
-        cxt.SP.material.SetFloat("_FlashAmount",1);
-        StartCoroutine(ResetColor());
-    }
+    // private void SetSP()
+    // {
+    //     cxt.SP.material.SetFloat("_FlashAmount",1);
+    //     StartCoroutine(ResetColor());
+    // }
 
-    IEnumerator ResetColor()
-    {
-        yield return new WaitForSeconds(0.1f);
-        cxt.SP.material.SetFloat("_FlashAmount",0);
-    }
+    // IEnumerator ResetColor()
+    // {
+    //     yield return new WaitForSeconds(0.1f);
+    //     cxt.SP.material.SetFloat("_FlashAmount",0);
+    // }
 }

@@ -124,7 +124,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.38, y: 0.28}
-    oldSize: {x: 7, y: 7}
+    oldSize: {x: 7, y: 6.9375}
     newSize: {x: 3, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -155,7 +155,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   damage: 1
   hitDirection: {x: 1, y: 0}
-  knockBack: 6
+  knockBack: 15
   cxt: {fileID: 0}
 --- !u!95 &-7233923765690646510
 Animator:

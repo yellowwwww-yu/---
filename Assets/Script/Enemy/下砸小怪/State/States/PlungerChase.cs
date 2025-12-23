@@ -15,6 +15,7 @@ public class PlungerChase : PlungerState
 
     public override void OnUpdate()
     {
+        SetScaleX();
         if (cxt.atAttacRange)
         {
             stateMachine.ChangeState("attack");
@@ -23,6 +24,10 @@ public class PlungerChase : PlungerState
 
     public override void OnFixedUpdate()
     {
+        if (cxt.hurt)
+        {
+            return;
+        }
         Vector2 targetPos = (Vector2)cxt.player.position+cxt.chaseOffset;
         Vector2 curPos = cxt.transform.position;
         Vector2 moveDir = (targetPos - curPos).normalized;
@@ -30,5 +35,16 @@ public class PlungerChase : PlungerState
         {
             cxt.RB.velocity = moveDir*cxt.chaseSpeed;
         }
+    }
+
+    private void SetScaleX()
+    {
+        Vector3 newScale = cxt.transform.localScale;
+        float dir = (cxt.player.transform.position - cxt.transform.position).x;
+        if (dir != 0)
+        {
+            newScale.x = Mathf.Sign(dir);
+        }        
+        cxt.transform.localScale = newScale;
     }
 }

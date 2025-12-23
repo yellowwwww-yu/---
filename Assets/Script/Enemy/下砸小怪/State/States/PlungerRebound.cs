@@ -12,7 +12,7 @@ public class PlungerRebound : PlungerState
 
     public override void OnEnter()
     {
-        cxt.animator.Play("PlungerReBound");
+        cxt.animator.Play("PlungerRebound");
         time = 0;
     }
 

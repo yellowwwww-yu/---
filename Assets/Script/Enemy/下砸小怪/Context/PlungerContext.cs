@@ -12,10 +12,12 @@ public class PlungerContext : MonoBehaviour
     private AttackRangeCheck attackRangeCheck;
     public Animator animator;
     public Transform player;
+    public RepulseSystem repulseSystem;
     [Header("ÅÐ¶Ï")]
     public bool findPlayer;
     public bool atAttacRange;
     public bool attackCooling;
+    public bool hurt = false;
     [Header("»ù´¡ÊôÐÔ")]
     public float attackCoolingTime;
     public float idleWalkSpeed;
@@ -28,6 +30,7 @@ public class PlungerContext : MonoBehaviour
     public float ReboundDuration;
     public float StopDuration;
     public Vector2 chaseOffset;
+    public float repulseResetTime;
     public event Action<Vector2> OnBound;
     public event Action StartAttack;
 
@@ -37,6 +40,7 @@ public class PlungerContext : MonoBehaviour
         playerCheck = gameObject.GetComponentInChildren<PlayerCheck>();
         attackRangeCheck = gameObject.GetComponentInChildren<AttackRangeCheck>();
         animator = gameObject.GetComponent<Animator>();
+        repulseSystem = gameObject.GetComponent<RepulseSystem>();
     }
 
     private void OnCollisionEnter2D(Collision2D collision)

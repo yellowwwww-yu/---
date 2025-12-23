@@ -73,6 +73,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6380359761159239595, guid: dd3b783370dd63d448baca921c1c822e, type: 3}
+      propertyPath: knockBack
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6380359761159239595, guid: dd3b783370dd63d448baca921c1c822e, type: 3}
       propertyPath: hitDirection.y
       value: -1
       objectReference: {fileID: 0}

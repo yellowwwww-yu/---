@@ -148,7 +148,7 @@ public class MoveController : MonoBehaviour
             curDirection = cxt.FaceDirection.x;
         }
         
-        if (inputDirX * runDirection < 0)
+        if (inputDirX * runDirection < 0&&!turnAround)
         {
             runDirection *= -1;
         }
@@ -166,7 +166,7 @@ public class MoveController : MonoBehaviour
             {
                 Debug.Log("TurnAround");
                 turnAround = true;
-                float duration = 1f;
+                float duration = 0.6f;
                 AnimationCurve curve = AnimationCurve.EaseInOut(0,1,1,-1);
                 cxt.curve.CurveValue(cxt.RB.velocity.x, duration, curve, v =>
                 {

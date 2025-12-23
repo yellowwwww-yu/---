@@ -7,9 +7,10 @@ public abstract class HitBox : MonoBehaviour
     public float damage;
     public Vector2 hitDirection;
     public float knockBack;
+    public HurtBox hurtBox;
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        HurtBox hurtBox = collision.GetComponent<HurtBox>();
+        hurtBox = collision.GetComponent<HurtBox>();
         OnHit();
         if (hurtBox)
         {

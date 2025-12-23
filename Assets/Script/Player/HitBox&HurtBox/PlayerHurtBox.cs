@@ -6,13 +6,15 @@ public class PlayerHurtBox : HurtBox
 {
     public PlayerContext cxt;
 
-    public void Awake()
+    public override void Awake()
     {
-        cxt = gameObject.GetComponent<PlayerContext>();
+        base.Awake();
+        cxt = gameObject.GetComponentInParent<PlayerContext>();
     }
     public override void OnHurt(HitData hitData)
     {
         base.OnHurt(hitData);
         cxt.hurt = true;
+        Debug.Log("hurt");
     }
 }
