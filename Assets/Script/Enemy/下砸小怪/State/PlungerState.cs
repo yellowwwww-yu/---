@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class PlungerState : EnemyState
+public abstract class PlungerState : EnemyState
 {
     public PlungerContext cxt;
     public PlungerStateMachine stateMachine;
@@ -10,5 +10,14 @@ public class PlungerState : EnemyState
     {
         this.cxt = cxt;
         this.stateMachine = stateMachine;
+    }
+
+    public override void OnUpdate()
+    {
+        base.OnUpdate();
+        if (cxt.Health == 0)
+        {
+            stateMachine.ChangeState("death");
+        }
     }
 }

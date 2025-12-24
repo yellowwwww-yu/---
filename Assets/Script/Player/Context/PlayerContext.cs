@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
 using JetBrains.Rider.Unity.Editor;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -11,7 +12,12 @@ public class PlayerContext : MonoBehaviour
     public Curve curve;
     public MoveController moveController;
     public Animator animator;
+    public RepulseSystem repulseSystem;
+    public SpriteRenderer SP;
+    public PlayerHurtBox hurtBox;
     [Header("属性值")]
+    public float MaxHealth;
+    public float MaxEnergy;
     public float WalkSpeed;
     public float RunSpeed;
     public float JumpForce;
@@ -22,13 +28,20 @@ public class PlayerContext : MonoBehaviour
     public float GravityScale = 2.5f;
     public float AttackDuration = 0.4f;
     public float RushDuration = 0.2f;
+    public float VirtualizeDuration = 1f;
+    public float HurtDuration;
     public Vector2 AttackDirection;
     public State curState;
+    [Header("属性变量")]
+    private PlayerModel model;
+    private PlayerView view;
+    public ModelControl modelControl;
     [Header("判断")]
     public Vector2 FaceDirection;
     public bool OnFloor = false;
     public bool OnWall = false;
     public bool hurt = false;
+    public bool virtualize = false;
     public bool hit = false;
     public bool attackEnd = false;
     public bool attackCooling => coolingTime>0;
@@ -37,6 +50,7 @@ public class PlayerContext : MonoBehaviour
     public bool combo => comboTime>0;
     private float comboTime = 0;
     public float maxComboTime = 1;
+    public float virtualizeTime = 0;
 
     private void Awake()
     {
@@ -44,12 +58,29 @@ public class PlayerContext : MonoBehaviour
         curve = gameObject.GetComponent<Curve>();
         moveController = gameObject.GetComponent<MoveController>();
         animator = gameObject.GetComponent<Animator>();
+        repulseSystem = gameObject.GetComponent<RepulseSystem>();
+        SP = gameObject.GetComponent<SpriteRenderer>();
+        hurtBox = gameObject.GetComponentInChildren<PlayerHurtBox>();
+        view = gameObject.GetComponent<PlayerView>();
+    }
+
+    private void Start()
+    {
+        model = new PlayerModel(MaxHealth,MaxEnergy);
+        modelControl = new ModelControl(model);
+        view.Bind(model);
     }
 
     private void Update()
     {
         SetAnimation();
         FaceDirection = (Vector2)transform.localScale;
+
+        if (virtualize)
+        {
+            virtualize = false;
+            StartCoroutine(Virtualize());
+        }
 
         if (comboTime > 0)
         {
@@ -74,6 +105,35 @@ public class PlayerContext : MonoBehaviour
     {
         coolingTime = maxCoolingTime;
     }
+
+    IEnumerator Virtualize()
+    {
+        hurtBox.Disable();
+        while (virtualizeTime < VirtualizeDuration)
+        {            
+            SP.material.SetFloat("_FlashAmount",0.7f);
+            yield return new WaitForSeconds(0.15f);
+            SP.material.SetFloat("_FlashAmount",0);
+            yield return new WaitForSeconds(0.15f);
+            virtualizeTime += 0.3f;
+        }
+        virtualizeTime = 0;
+        SP.material.SetFloat("_FlashAmount",0);
+        hurtBox.Enable();
+    }
+
+    //闪白
+    private void SetSP()
+    {
+        SP.material.SetFloat("_FlashAmount",1);
+        StartCoroutine(ResetColor());
+    }
+    IEnumerator ResetColor()
+    {
+        yield return new WaitForSeconds(0.25f);
+        SP.material.SetFloat("_FlashAmount",0);
+    }
+
 
     private void SetAnimation()
     {

@@ -16,6 +16,7 @@ public class PlungerIdle : PlungerState
 
     public override void OnUpdate()
     {
+        base.OnUpdate();
         if (!cxt.findPlayer && !cxt.attackCooling)
         {
             stateMachine.ChangeState("idleWalk");

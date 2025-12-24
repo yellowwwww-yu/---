@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel.Design;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -19,6 +20,7 @@ public class PlungerContext : MonoBehaviour
     public bool attackCooling;
     public bool hurt = false;
     [Header("基础属性")]
+    public float MaxHealth;
     public float attackCoolingTime;
     public float idleWalkSpeed;
     public float idleWalkRangeRadius;
@@ -33,6 +35,19 @@ public class PlungerContext : MonoBehaviour
     public float repulseResetTime;
     public event Action<Vector2> OnBound;
     public event Action StartAttack;
+    [Header("属性变量")]
+    [SerializeField]private float _health;
+    public float Health
+    {
+        get
+        {
+            return _health;
+        }
+        set
+        {
+            _health = Mathf.Clamp(value,0,MaxHealth);
+        }
+    }
 
     private void Awake()
     {
@@ -41,6 +56,11 @@ public class PlungerContext : MonoBehaviour
         attackRangeCheck = gameObject.GetComponentInChildren<AttackRangeCheck>();
         animator = gameObject.GetComponent<Animator>();
         repulseSystem = gameObject.GetComponent<RepulseSystem>();
+    }
+
+    private void Start()
+    {
+        Health = MaxHealth;
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -65,5 +85,10 @@ public class PlungerContext : MonoBehaviour
     public void Attack()
     {
         StartAttack?.Invoke();
+    }
+
+    public void Death()
+    {
+        gameObject.SetActive(false);
     }
 }

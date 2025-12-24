@@ -15,6 +15,7 @@ public class PlungerChase : PlungerState
 
     public override void OnUpdate()
     {
+        base.OnUpdate();
         SetScaleX();
         if (cxt.atAttacRange)
         {

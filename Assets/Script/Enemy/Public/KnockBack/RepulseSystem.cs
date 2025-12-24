@@ -18,7 +18,7 @@ public class RepulseSystem : MonoBehaviour
     
     private void Awake()
     {
-        RB = gameObject.GetComponentInParent<Rigidbody2D>();
+        RB = gameObject.GetComponent<Rigidbody2D>();
     }
 
     private void FixedUpdate()

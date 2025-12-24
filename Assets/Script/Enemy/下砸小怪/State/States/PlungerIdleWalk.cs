@@ -21,6 +21,7 @@ public class PlungerIdleWalk : PlungerState
 
     public override void OnUpdate()
     {
+        base.OnUpdate();
         SetScaleX();
         if (cxt.findPlayer)
         {

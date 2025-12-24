@@ -18,7 +18,7 @@ public class PlungerRebound : PlungerState
 
     public override void OnUpdate()
     {
-        
+        base.OnUpdate();
     }
 
     public override void OnFixedUpdate()

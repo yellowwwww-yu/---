@@ -23,6 +23,6 @@ public class Combat : State
 
     public override void OnUpdate()
     {
-        base.OnUpdate();        
+        base.OnUpdate();   
     }
 }

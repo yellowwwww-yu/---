@@ -13,6 +13,15 @@ public class RootState : State
         children["locomotionState"] = new Locomotion(cxt,playerSM);
         children["combatState"] = new Combat(cxt,playerSM);
         children["skillState"] = new Skill(cxt,playerSM);
+        children["hurtState"] = new Hurts(cxt,playerSM);
     }
 
+    public override void OnUpdate()
+    {
+        base.OnUpdate();
+        if (cxt.hurt)
+        {
+            playerSM.ChangeState(children["hurtState"].children["hurt"]);
+        }
+    }
 }

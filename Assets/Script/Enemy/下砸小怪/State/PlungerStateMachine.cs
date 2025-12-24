@@ -20,6 +20,7 @@ public class PlungerStateMachine : EnemyStateMachine
         states["attack"] = new PlungerAttack(cxt,this);
         states["stopAttack"] = new PlungerStopAttack(cxt,this);
         states["reBound"] = new PlungerRebound(cxt,this);
+        states["death"] = new PlungerDeath(cxt,this);
         ChangeState("idle");
     }
 }

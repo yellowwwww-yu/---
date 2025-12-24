@@ -30,13 +30,13 @@ public class MoveController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (cxt.hit)
-        {
-            ApplyRecoil();
-        }
         if (!canMove)
         {
             return;
+        }
+        if (cxt.hit)
+        {
+            ApplyRecoil();
         }
         inputDirX = getMoveDirectionX();
         if (cxt.curState != null)

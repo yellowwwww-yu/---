@@ -25,6 +25,7 @@ public class PlayerNomalHitBox : HitBox
         {
             hitDirection = cxt.AttackDirection;
             cxt.hit = true;
+            cxt.modelControl.AddEnergy(1);
         }        
     }
 }

@@ -25,11 +25,13 @@ public class Camera : MonoBehaviour
         if (Mathf.Abs(diff.x) > deadZoneSize.x)
         {
             camPos.x = targetPosition.x - Mathf.Sign(diff.x)*deadZoneSize.x;
+            // camPos.x = Mathf.Round(camPos.x*16)/16;
         }
 
         if (Mathf.Abs(diff.y) > deadZoneSize.y)
         {
             camPos.y = targetPosition.y - Mathf.Sign(diff.y)*deadZoneSize.y;
+            // camPos.y = Mathf.Round(camPos.y*16)/16;
         }
 
         transform.position = Vector3.SmoothDamp(

@@ -27,7 +27,7 @@ public class PlungerAttack : PlungerState
 
     public override void OnUpdate()
     {
-        
+        base.OnUpdate();
         if (time > cxt.AttackDuration)
         {
             attack = false;

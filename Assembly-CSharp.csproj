@@ -65,6 +65,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Script\Public\自动删除实例化\Contral.cs" />
+    <Compile Include="Assets\Script\Public\MVC\观察者模式\Observer.cs" />
     <Compile Include="Assets\Script\Public\HitBox&amp;HurtBox\HurtBox.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\GroundStates\Run.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\WallState.cs" />
@@ -78,9 +79,12 @@
     <Compile Include="Assets\Script\Player\PhysicCheck\WallCheck.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\AirStates\Jump.cs" />
     <Compile Include="Assets\Script\Enemy\Public\StateMachine\EnemyState.cs" />
+    <Compile Include="Assets\Script\Player\StateScript\States\Hurt\Hurts.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Combat\AttackStates\ComboAttack.cs" />
     <Compile Include="Assets\Script\BoolParticleSystem\BoolSystem.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\HitBox&amp;HurtBox\PlungerHitBox.cs" />
+    <Compile Include="Assets\Script\Public\MVC\PlayerView.cs" />
+    <Compile Include="Assets\Script\Player\StateScript\States\Hurt\States\Death.cs" />
     <Compile Include="Assets\Settings\InputSet\InputManager.cs" />
     <Compile Include="Assets\Script\Player\Context\PlayerContext.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\PlungerState.cs" />
@@ -94,11 +98,14 @@
     <Compile Include="Assets\Script\Enemy\TestMan\TestManHurtBox.cs" />
     <Compile Include="Assets\Script\Public\实例化工厂\Plant.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\GroundStates\Idle.cs" />
+    <Compile Include="Assets\Script\Public\MVC\PlayerModel.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\GroundStates\Walk.cs" />
+    <Compile Include="Assets\Script\Player\StateScript\States\Hurt\States\Hurt.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerIdle.cs" />
     <Compile Include="Assets\Prefab\Player刀光\Destroy.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\RootState.cs" />
     <Compile Include="Assets\Script\Enemy\Public\StateMachine\EnemyStateMachine.cs" />
+    <Compile Include="Assets\Script\Public\MVC\ModelControl.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerStopAttack.cs" />
     <Compile Include="Assets\Script\Player\StateScript\State.cs" />
     <Compile Include="Assets\Script\Player\StateScript\PlayerStateMachine.cs" />
@@ -110,6 +117,7 @@
     <Compile Include="Assets\Script\Enemy\Public\KnockBack\RepulseSystem.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\AirStates\RunJump.cs" />
     <Compile Include="Assets\Settings\InputSet\Input.cs" />
+    <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerDeath.cs" />
     <Compile Include="Assets\Script\Player\HitBox&amp;HurtBox\PlayerHurtBox.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Skill\States\Rush.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\Context\PlungerContext.cs" />
