@@ -16,6 +16,10 @@ public class PlayerHurtBox : HurtBox
     public override void OnHurt(HitData hitData)
     {
         base.OnHurt(hitData);
+        if (cxt.hurt)
+        {
+            return;
+        }
         cxt.modelControl.TakeDamage(hitData.damage);
         cxt.hurt = true;
         cxt.virtualize = true;

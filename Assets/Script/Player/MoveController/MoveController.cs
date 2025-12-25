@@ -65,6 +65,7 @@ public class MoveController : MonoBehaviour
 
     public void ChangeMoveModule(string module)
     {
+        canMove = true;
         curMoveModule = module;
         time = 0;
         if (module == "run")

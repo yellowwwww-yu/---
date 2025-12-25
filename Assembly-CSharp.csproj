@@ -94,11 +94,13 @@
     <Compile Include="Assets\Script\Player\PhysicCheck\FloorCheck.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\AirStates\DoubleJump.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerIdleWalk.cs" />
+    <Compile Include="Assets\Script\UI\Health\Heart\HeartUI.cs" />
     <Compile Include="Assets\Script\Public\动画曲线\Curve.cs" />
     <Compile Include="Assets\Script\Enemy\TestMan\TestManHurtBox.cs" />
     <Compile Include="Assets\Script\Public\实例化工厂\Plant.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\GroundStates\Idle.cs" />
     <Compile Include="Assets\Script\Public\MVC\PlayerModel.cs" />
+    <Compile Include="Assets\Script\UI\Health\HealthUI.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\GroundStates\Walk.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Hurt\States\Hurt.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerIdle.cs" />
@@ -126,6 +128,7 @@
     <Compile Include="Assets\Script\Enemy\TestMan\TestManContext.cs" />
     <Compile Include="Assets\Script\Enemy\Public\HitBox&amp;HurtBox\EnemyHurtBox.cs" />
     <Compile Include="Assets\Script\Enemy\Public\PlayerCheck\AttackRangeCheck.cs" />
+    <Compile Include="Assets\Script\UI\Energy\EnergyUI.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\HitBox&amp;HurtBox\PlungerHurtBox.cs" />
     <Compile Include="Assets\Script\Public\对象池\PoolManager.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Combat\AttackStates\DownAttack.cs" />

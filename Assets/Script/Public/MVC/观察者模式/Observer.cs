@@ -30,6 +30,6 @@ public class Observer<T>
 
     public Observer(T initialValue = default)
     {
-        Value = default;
+        _value = initialValue;
     }
 }

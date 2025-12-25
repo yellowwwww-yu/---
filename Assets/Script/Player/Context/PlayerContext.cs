@@ -16,8 +16,10 @@ public class PlayerContext : MonoBehaviour
     public SpriteRenderer SP;
     public PlayerHurtBox hurtBox;
     [Header(" Ù–‘÷µ")]
-    public float MaxHealth;
+    public int MaxHealth;
     public float MaxEnergy;
+    public float recoverHealth;
+    public float recoverEnergy;
     public float WalkSpeed;
     public float RunSpeed;
     public float JumpForce;
@@ -68,7 +70,7 @@ public class PlayerContext : MonoBehaviour
     {
         model = new PlayerModel(MaxHealth,MaxEnergy);
         modelControl = new ModelControl(model);
-        view.Bind(model);
+        view.Bind(model,this);
     }
 
     private void Update()
