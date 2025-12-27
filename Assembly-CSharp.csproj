@@ -73,7 +73,6 @@
     <Compile Include="Assets\Script\Player\StateScript\States\Combat\Combat.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Combat\AttackStates\UpAttack.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Skill\Skill.cs" />
-    <Compile Include="Assets\Script\Camera\Camera.cs" />
     <Compile Include="Assets\Script\Enemy\Public\PlayerCheck\PlayerCheck.cs" />
     <Compile Include="Assets\Script\Public\HitBox&amp;HurtBox\HitBox.cs" />
     <Compile Include="Assets\Script\Player\PhysicCheck\WallCheck.cs" />
@@ -94,6 +93,7 @@
     <Compile Include="Assets\Script\Player\PhysicCheck\FloorCheck.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\AirStates\DoubleJump.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerIdleWalk.cs" />
+    <Compile Include="Assets\Script\Camera\CameraManager.cs" />
     <Compile Include="Assets\Script\UI\Health\Heart\HeartUI.cs" />
     <Compile Include="Assets\Script\Public\动画曲线\Curve.cs" />
     <Compile Include="Assets\Script\Enemy\TestMan\TestManHurtBox.cs" />
@@ -110,6 +110,7 @@
     <Compile Include="Assets\Script\Public\MVC\ModelControl.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerStopAttack.cs" />
     <Compile Include="Assets\Script\Player\StateScript\State.cs" />
+    <Compile Include="Assets\Script\UI\UIManager.cs" />
     <Compile Include="Assets\Script\Player\StateScript\PlayerStateMachine.cs" />
     <Compile Include="Assets\Script\Player\HitBox&amp;HurtBox\PlayerNomalHitBox.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerAttack.cs" />

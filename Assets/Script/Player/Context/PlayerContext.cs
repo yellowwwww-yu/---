@@ -35,7 +35,7 @@ public class PlayerContext : MonoBehaviour
     public Vector2 AttackDirection;
     public State curState;
     [Header(" Ù–‘±‰¡ø")]
-    private PlayerModel model;
+    // private PlayerModel model;
     private PlayerView view;
     public ModelControl modelControl;
     [Header("≈–∂œ")]
@@ -63,14 +63,17 @@ public class PlayerContext : MonoBehaviour
         repulseSystem = gameObject.GetComponent<RepulseSystem>();
         SP = gameObject.GetComponent<SpriteRenderer>();
         hurtBox = gameObject.GetComponentInChildren<PlayerHurtBox>();
-        view = gameObject.GetComponent<PlayerView>();
     }
 
     private void Start()
     {
-        model = new PlayerModel(MaxHealth,MaxEnergy);
-        modelControl = new ModelControl(model);
-        view.Bind(model,this);
+        // model = PlayerModel.instance;
+        modelControl = new ModelControl(PlayerModel.instance);
+        if (UIManager.instance != null)
+        {
+            view = UIManager.instance.playerView;
+            view.Bind(PlayerModel.instance);
+        }        
     }
 
     private void Update()

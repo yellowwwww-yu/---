@@ -5,14 +5,12 @@ using UnityEngine;
 public class PlayerView : MonoBehaviour
 {
     private PlayerModel model;
-    private PlayerContext cxt;
     [SerializeField]private HealthUI healthUI;
     [SerializeField]private EnergyUI energyUI;
 
-    public void Bind(PlayerModel model,PlayerContext cxt)
+    public void Bind(PlayerModel model)
     {
         this.model = model;
-        this.cxt = cxt;
         model.Health.OnValueChanged += OnHealthChanged;
         model.Energy.OnValueChanged += OnEnergyChanged;
         Initialize();
@@ -29,7 +27,7 @@ public class PlayerView : MonoBehaviour
 
     private void Initialize()
     {
-        healthUI.Initialize(cxt.MaxHealth);
+        healthUI.Initialize(model.maxHealth);
     }
 
     private void OnHealthChanged(int oldValue,int newValue)
@@ -40,7 +38,7 @@ public class PlayerView : MonoBehaviour
 
     private void OnEnergyChanged(float oldValue,float newValue)
     {
-        float ratio = newValue/cxt.MaxEnergy;
+        float ratio = newValue/model.maxEnergy;
         float newPosY = -75 + 75*ratio;
         Debug.Log(newValue);
         energyUI.SetFillPos(newPosY);

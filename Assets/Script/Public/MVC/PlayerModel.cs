@@ -2,10 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class PlayerModel
+public class PlayerModel: MonoBehaviour
 {
-    private int maxHealth;
-    private float maxEnergy;
+    public int maxHealth;
+    public float maxEnergy;
     private Observer<int> _health;
     private Observer<float> _energy;
     public Observer<int> Health
@@ -39,11 +39,22 @@ public class PlayerModel
         }
     }
     
-    public PlayerModel(int MaxHealth,float MaxEnergy)
+    public static PlayerModel instance;
+
+    private void Awake()
     {
-        maxHealth = MaxHealth;
-        maxEnergy = MaxEnergy;
-        _health = new Observer<int>(MaxHealth);
+        if (instance == null)
+        {
+            instance = this;
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+        DontDestroyOnLoad(gameObject);
+
+        _health = new Observer<int>(maxHealth);
         _energy = new Observer<float>(0);
     }
+    
 }

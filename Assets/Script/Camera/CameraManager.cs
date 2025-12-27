@@ -2,23 +2,45 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Camera : MonoBehaviour
+public class CameraManager : MonoBehaviour
 {
+    public GameObject mainCamera;
+    private Camera myCamera;
     public Vector2 deadZoneSize = new Vector2(2f,1f);
     public Vector3 velocity = Vector3.zero;
     public Vector3 offset = new Vector3(0,2,0);
     public GameObject player;
+    public float size;
     public float smoothTime = 1.5f;
     private float lookTime = 0;
+    public static CameraManager instance;
 
     void Awake()
     {
+        if (instance == null)
+        {
+            instance = this;
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+        DontDestroyOnLoad(gameObject);
+
+
+        mainCamera = GameObject.FindGameObjectWithTag("MainCamera");
+        myCamera = mainCamera.GetComponent<Camera>();
         player = GameObject.FindGameObjectWithTag("Player");
+    }
+
+    private void Start()
+    {
+        myCamera.orthographicSize = size;
     }
 
     private void FixedUpdate()
     {
-        Vector3 camPos = transform.position;
+        Vector3 camPos = mainCamera.transform.position;
         Vector3 targetPosition = player.transform.position+offset;
         Vector3 diff = targetPosition - camPos;
 
@@ -34,8 +56,8 @@ public class Camera : MonoBehaviour
             // camPos.y = Mathf.Round(camPos.y*16)/16;
         }
 
-        transform.position = Vector3.SmoothDamp(
-            transform.position,
+        mainCamera.transform.position = Vector3.SmoothDamp(
+            mainCamera.transform.position,
             new Vector3(camPos.x,camPos.y,camPos.z),
             ref velocity,
             smoothTime
@@ -46,7 +68,7 @@ public class Camera : MonoBehaviour
 
     private void Look()
     {
-        Vector3 camPos = transform.position;
+        Vector3 camPos = mainCamera.transform.position;
         Vector3 UpOffset = new Vector3(0,2,0);
         Vector3 DownOffset = new Vector3(0,-6,0);
         Vector3 targetPos = camPos;
@@ -73,8 +95,8 @@ public class Camera : MonoBehaviour
 
         if(InputManager.inistance.inputDirection.y != 0&&cxt.OnFloor&&lookTime>1.5f)
         {
-            transform.position = Vector3.SmoothDamp(
-                transform.position,
+            mainCamera.transform.position = Vector3.SmoothDamp(
+                mainCamera.transform.position,
                 targetPos,
                 ref velocity,
                 smoothTime

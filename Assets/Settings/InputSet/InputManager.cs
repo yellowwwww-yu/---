@@ -22,7 +22,7 @@ public class InputManager : MonoBehaviour
             inistance = this;
         }
         else{
-            Destroy(this);
+            Destroy(gameObject);
         }
         DontDestroyOnLoad(gameObject);
     }
