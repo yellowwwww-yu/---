@@ -62,4 +62,9 @@ public class PoolManager : MonoBehaviour
     {
         pools[prefab].Release(obj);
     }
+
+    public void ClearPools()
+    {
+        pools.Clear();
+    }
 }

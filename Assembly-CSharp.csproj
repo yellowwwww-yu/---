@@ -66,7 +66,9 @@
   <ItemGroup>
     <Compile Include="Assets\Script\Public\自动删除实例化\Contral.cs" />
     <Compile Include="Assets\Script\Public\MVC\观察者模式\Observer.cs" />
+    <Compile Include="Assets\Script\Public\Scene\GameManager\GameManager.cs" />
     <Compile Include="Assets\Script\Public\HitBox&amp;HurtBox\HurtBox.cs" />
+    <Compile Include="Assets\Script\Public\Scene\SceneManager\MySceneManager.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\GroundStates\Run.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\WallState.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerRebound.cs" />
@@ -123,6 +125,7 @@
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\States\PlungerDeath.cs" />
     <Compile Include="Assets\Script\Player\HitBox&amp;HurtBox\PlayerHurtBox.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Skill\States\Rush.cs" />
+    <Compile Include="Assets\Script\Public\Scene\SceneChange\SceneChange.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\Context\PlungerContext.cs" />
     <Compile Include="Assets\Script\Player\StateScript\States\Locomotion\AirState.cs" />
     <Compile Include="Assets\Script\Enemy\下砸小怪\State\PlungerStateMachine.cs" />
@@ -975,6 +978,10 @@
       <HintPath>Library\ScriptAssemblies\PsdPlugin.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="com.unity.cinemachine.editor">
+      <HintPath>Library\ScriptAssemblies\com.unity.cinemachine.editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Burst.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.Burst.Editor.dll</HintPath>
       <Private>False</Private>
@@ -1039,10 +1046,6 @@
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.VisualScripting.Flow.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.InternalAPIEngineBridge.001">
       <HintPath>Library\ScriptAssemblies\Unity.InternalAPIEngineBridge.001.dll</HintPath>
       <Private>False</Private>
@@ -1051,12 +1054,12 @@
       <HintPath>Library\ScriptAssemblies\Unity.Mathematics.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.2D.Common.Runtime">
-      <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Runtime.dll</HintPath>
+    <Reference Include="Unity.VisualScripting.Flow.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="UnityEngine.UI">
-      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
+    <Reference Include="Unity.2D.Common.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.2D.Tilemap.Extras.Editor">
@@ -1073,6 +1076,10 @@
     </Reference>
     <Reference Include="Unity.InputSystem.ForUI">
       <HintPath>Library\ScriptAssemblies\Unity.InputSystem.ForUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.SettingsProvider.Editor">
@@ -1129,6 +1136,10 @@
     </Reference>
     <Reference Include="Unity.VisualScripting.State">
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Cinemachine">
+      <HintPath>Library\ScriptAssemblies\Cinemachine.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.2D.SpriteShape.Editor">

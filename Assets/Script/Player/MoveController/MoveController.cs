@@ -104,7 +104,7 @@ public class MoveController : MonoBehaviour
     private void AirMove()
     {
         float SpeedX = Mathf.Abs(cxt.RB.velocity.x);
-        if (SpeedX > cxt.WalkSpeed)
+        if (SpeedX > cxt.WalkSpeed+5)
         {
             float duration = 2f;
             float endValue = cxt.WalkSpeed/cxt.RunSpeed;

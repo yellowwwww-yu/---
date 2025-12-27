@@ -24,7 +24,7 @@ public class AirState : State
     public override void OnUpdate()
     {
         base.OnUpdate();
-        if (cxt.OnFloor&&cxt.RB.velocity.y<=0)
+        if (cxt.OnFloor&&cxt.RB.velocity.y<=0&&!(cxt.curState is Fall))
         {
             Plant.instance.CreatLandSmoke(cxt.transform);
             if (InputManager.inistance.run)

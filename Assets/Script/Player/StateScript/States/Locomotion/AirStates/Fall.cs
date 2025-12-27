@@ -18,6 +18,18 @@ public class Fall : State
     public override void OnUpdate()
     {
         base.OnUpdate();
+        if (cxt.OnFloor)
+        {
+            Plant.instance.CreatLandSmoke(cxt.transform);
+            if (InputManager.inistance.run)
+            {
+                playerSM.ChangeState(playerSM.rootState.children["locomotionState"].children["groundState"].children["run"]);
+            }
+            else
+            {
+                playerSM.ChangeState(playerSM.rootState.children["locomotionState"].children["groundState"].children["idle"]);
+            }
+        }
     }
     public override void OnFixedUpdate()
     {
